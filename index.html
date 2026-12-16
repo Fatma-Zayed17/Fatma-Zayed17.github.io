@@ -49,6 +49,8 @@ h2{font-size:1.9rem;margin-bottom:1.2rem}
 .flow b{display:block;font-family:"Bricolage Grotesque",sans-serif}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 0;padding:0;list-style:none}
 .tags li{font:500 .82rem "Bricolage Grotesque",sans-serif;border:1px solid var(--line);border-radius:2rem;padding:.15rem .7rem;color:var(--muted)}
+.film{display:block;width:100%;max-width:48rem;margin:1.2rem 0 .4rem;border-radius:.6rem;background:#000}
+.feature ul:not(.tags){padding-left:1.1rem}
 .note{color:var(--muted);font-size:.93rem;margin-top:1rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem}
 .item h3{font-size:1.15rem;margin-bottom:.3rem}
@@ -75,6 +77,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
 <p class="lead">AI Engineering graduate from King Salman International University, now studying for a Master’s in Computer Science (Artificial Intelligence) at Sadat City University. I build NLP, computer vision and LLM systems, and I’m interested in research.</p>
 <div class="links">
 <a class="btn primary" href="#featured">See the featured project</a>
+<a class="btn" href="#research">Research</a>
 <a class="btn" href="https://github.com/Fatma-Zayed17">GitHub</a>
 <a class="btn" href="https://linkedin.com/in/fatma-zayed">LinkedIn</a>
 </div>
@@ -106,6 +109,27 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;color:var(--muted)
 <ul class="tags"><li>Neo4j AuraDB</li><li>Cypher</li><li>Vector index</li><li>Python</li><li>OpenAI API</li><li>Streamlit</li></ul>
 <p class="note">The dataset is a 12-movie sample, so this is a reference implementation of the pattern rather than a benchmark. Built after completing the Neo4j &amp; Generative AI Certification.</p>
 <p><a href="https://github.com/Fatma-Zayed17/graphrag-movies">View the code on GitHub</a></p>
+</div>
+</section>
+
+<section id="research">
+<h2>Research</h2>
+<div class="feature">
+<h3>Stability of SHAP Explanations in Credit-Risk Models</h3>
+<p>Credit-risk models decide who gets a loan, and SHAP rankings are the usual way to explain them. But a ranking is computed from one model, trained with one random seed, on one split, from one period. This study measures how much the ranking moves when only those things change, for XGBoost and LightGBM on German Credit, Give Me Some Credit and Lending Club.</p>
+<ul>
+<li>Seeds barely matter on real data: mean Spearman 0.977 to 0.994 between rankings.</li>
+<li>Time matters a lot: on Lending Club the between-year Spearman is about 0.62, against 0.98 for seeds alone.</li>
+<li>Reports of credit-model explanations should carry split-level and time-level uncertainty, not seed-level alone.</li>
+</ul>
+<p class="note">Written with Dr. Ibrahim Selim, University of Sadat City.</p>
+<video class="film" controls preload="metadata" playsinline src="shap-explainer-720p.mp4" aria-label="90-second explainer video of the paper"></video>
+<p class="note">90-second explainer: music only, Egyptian Arabic with English on-screen text.</p>
+<div class="links">
+<a class="btn primary" href="https://github.com/Fatma-Zayed17/shap-stability-credit-risk/blob/main/paper/Fatma_Zayed_SHAP_stability_credit_risk.pdf">Read the paper (PDF)</a>
+<a class="btn" href="https://github.com/Fatma-Zayed17/shap-stability-credit-risk">Code and results</a>
+<a class="btn" href="shap-explainer-720p.mp4">Open the video</a>
+</div>
 </div>
 </section>
 
